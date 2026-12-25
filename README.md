@@ -1,6 +1,6 @@
 # Gemini API Examples
 
-![Seven tiles: text, stream, chat, JSON, image, tools and meaning](docs/cover.jpg)
+![Seven steps, from asking a question to search by meaning](docs/cover.jpg)
 
 Seven small Python programs, one for each thing you'll need most. Nothing to install, so you can see exactly what is sent.
 
