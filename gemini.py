@@ -8,6 +8,9 @@ import urllib.request
 BASE = os.environ.get("GEMINI_URL", "https://generativelanguage.googleapis.com/v1beta")
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-helium")
 
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")  # So emoji also work when you save the output to a file on Windows.
+
 
 def post(path, body):
     key = os.environ.get("GEMINI_API_KEY")
